@@ -31,12 +31,12 @@
 
 **Precondizioni** 
 
-              * è stato inizializzato un nuovo intervento
+              * è stato inizializzato un nuovo intervento 
               * si è in possesso di un codiceItem ottenuto tramite ricerca 
 
 **Postcondizioni:**
            
-              * Un istanza ri di rigaIntervento è stata creata
-              * L'istanza ri è stata associata all'Intervento corrente
-              * ri.quantita è diventata quantita
-              * viene aggiornata la quantità  in magazzino di item relativi a codiceItem
+              * Un istanza ri di rigaIntervento è stata creata (creazione di istanza)
+              * L'istanza ri è stata associata all'Intervento corrente (associazione formata)
+              * ri.quantita è diventata quantita (attributo modificato)
+              * viene aggiornata la quantità  in magazzino di item relativi a codiceItem (attributo modificato)
