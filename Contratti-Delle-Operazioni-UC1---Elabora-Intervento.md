@@ -82,4 +82,5 @@
 
                * E' stata creata un istanza p di pagamento (creazione di istanza)
                * L'istanza p è stata associata all'intervento corrente (associazione formata)
+               * Gli attributi di p sono stati inizializzati (modifica di attributi)
                * l'attributo i.codicePagamento viene sostituito da p.codicePagamento (modifica attributi) 
