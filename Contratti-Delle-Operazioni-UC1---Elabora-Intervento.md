@@ -31,12 +31,55 @@
 
 **Precondizioni** 
 
-              * è stato inizializzato un nuovo intervento 
-              * si è in possesso di un codiceItem ottenuto tramite ricerca 
+              * E' stato inizializzato un nuovo intervento 
+              * Si è in possesso di un codiceItem ottenuto tramite ricerca 
 
 **Postcondizioni:**
            
               * Un istanza ri di rigaIntervento è stata creata (creazione di istanza)
               * L'istanza ri è stata associata all'Intervento corrente (associazione formata)
               * ri.quantita è diventata quantita (attributo modificato)
+              * viene aggiornato l'attributo i.ammontare 
               * viene aggiornata la quantità  in magazzino di item relativi a codiceItem (attributo modificato)
+
+# C04: fineIntervento
+
+**Operazione** fineIntervento()
+
+**Riferimenti** casi d'uso: Elabora Intervento
+
+**Precondizioni** 
+
+               * è stata creata un istanza i di intervento
+               * è stata creata almeno un istanza ri di rigaIntervento associata ad i
+
+**Postcondizioni:**  
+
+                * l'attributo i.completato è diventato true
+
+# C04: ricercaIntervento
+
+**Operazione** ricercaIntervento(filtriRicerca)
+
+**Riferimenti** casi d'uso: Elabora Intervento
+
+**Precondizioni** nessuna 
+
+**Postcondizioni:**  è stato restiuito in output il codice dell'intervento se presente
+
+# C04: effettuaPagamento
+
+**Operazione** effettuaPagamento(codiceIntervento)
+
+**Riferimenti** casi d'uso: Elabora Intervento
+
+**Precondizioni** 
+           
+               * Si è in possesso di un codiceIntervento ottenuto tramite ricerca 
+               * l'istanza i di intervento avente codiceIntervento=i.codiceIntervento risulta completata
+               
+**Postcondizioni:**  
+
+               * E' stata creata un istanza p di pagamento (creazione di istanza)
+               * L'istanza p è stata associata all'intervento corrente (associazione formata)
+               * l'attributo i.pagato viene impostato true 
