@@ -71,7 +71,7 @@
 
 **Operazione** effettuaPagamento(codiceIntervento)
 
-**Riferimenti** casi d'uso: Elabora Intervento
+**Riferimenti** casi d'uso: Gestione Pagamento
 
 **Precondizioni** 
            
