@@ -57,7 +57,7 @@
 
                 * l'attributo i.completato è diventato true
 
-# C04: ricercaIntervento
+# C05: ricercaIntervento
 
 **Operazione** ricercaIntervento(filtriRicerca)
 
@@ -67,7 +67,7 @@
 
 **Postcondizioni:**  è stato restiuito in output il codice dell'intervento se presente
 
-# C04: effettuaPagamento
+# C06: effettuaPagamento
 
 **Operazione** effettuaPagamento(codiceIntervento)
 
