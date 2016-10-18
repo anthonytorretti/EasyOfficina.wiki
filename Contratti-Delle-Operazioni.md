@@ -24,9 +24,9 @@
 
 **Postcondizioni:**
            
-              * L'istanza _i_ di intervento è stata creata (creazione di istanza)
-              * L'istanza _**i**_ viene associata al veicolo (associazione formata)
-              * Gli attributi di _**i**_ sono stati inizializzati (modifica di attributi)
+              * L'istanza i di intervento è stata creata (creazione di istanza)
+              * L'istanza i viene associata al veicolo (associazione formata)
+              * Gli attributi di i sono stati inizializzati (modifica di attributi)
    
              
 ## C03:nuovoCliente
@@ -39,7 +39,7 @@
 
 **Postcondizioni:**  
 
-              * L'Istanza  _**c**_ di Cliente è stata creata (creazione di istanza)
+              * L'Istanza  c di Cliente è stata creata (creazione di istanza)
 
                      
 ## C04:nuovoVeicolo
@@ -52,7 +52,7 @@
 
 **Postcondizioni:**  
 
-              * L'Istanza  _**v**_ di Veicolo è stata creata (creazione di istanza)
+              * L'Istanza  v di Veicolo è stata creata (creazione di istanza)
     
 #**DA VEDERE DOPO**
 
