@@ -24,7 +24,7 @@
 
 **Postcondizioni:**
            
-              * L'istanza **i** di intervento è stata creata (creazione di istanza)
+              * L'istanza _i_ di intervento è stata creata (creazione di istanza)
               * L'istanza _**i**_ viene associata al veicolo (associazione formata)
               * Gli attributi di _**i**_ sono stati inizializzati (modifica di attributi)
    
