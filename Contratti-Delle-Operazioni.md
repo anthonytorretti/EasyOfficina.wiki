@@ -35,7 +35,7 @@
 
 **Precondizioni** il cliente non esiste nel sistema
 
-**Postcondizioni:**  è stata creata una istanza di Cliente (creazione di istanza)
+**Postcondizioni:**  è stata creata una istanza _**c**_ di Cliente (creazione di istanza)
 
                      
 ## C04:nuovoVeicolo
@@ -46,7 +46,7 @@
 
 **Precondizioni** il veicolo non esiste nel sistema
 
-**Postcondizioni:**  è stata creata una istanza di Veicolo (creazione di istanza)
+**Postcondizioni:**  è stata creata una istanza _**v**_ di Veicolo (creazione di istanza)
 
     
 #**DA VEDERE DOPO**
