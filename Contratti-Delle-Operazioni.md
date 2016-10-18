@@ -1,8 +1,22 @@
-# C01: nuovoIntervento
+#**CASO D'USO AVVIA_INTERVENTO**
+
+
+## C01: ricercaCliente
+
+**Operazione** ricercaCliente(filtriRicerca)
+
+**Riferimenti** casi d'uso: AvviaIntervento
+
+**Precondizioni** l'utente deve essere loggato nel sistema
+
+**Postcondizioni:**  è stato restiuito in output il codice del cliente se presente
+
+
+## C02: nuovoIntervento
 
 **Operazione** nuovoIntervento(veicolo)
 
-**Riferimenti** casi d'uso: Elabora Intervento
+**Riferimenti** casi d'uso: AvviaIntervento
 
 **Precondizioni** l'utente Addetto Vendite deve essere loggato nel sistema
 
@@ -11,9 +25,34 @@
               * L'istanza i di intervento è stata creata (creazione di istanza)
               * L'istanza i viene associata al veicolo (associazione formata)
               * Gli attributi di i sono stati inizializzati (modifica di attributi)
-              
-              
-# C02: ricercaItem
+   
+             
+## C03:nuovoCliente
+
+**Operazione** NuovoCliente(Dati del Cliente)
+
+**Riferimenti** casi d'uso: AvviaIntervento
+
+**Precondizioni** il cliente non esiste nel sistema
+
+**Postcondizioni:**  è stata creata una istanza di Cliente (creazione di istanza)
+
+                     
+## C04:nuovoVeicolo
+
+**Operazione** NuovoVeicolo(Dati Del Veicolo, codiceCliente)
+
+**Riferimenti** casi d'uso: AvviaIntervento
+
+**Precondizioni** il veicolo non esiste nel sistema
+
+**Postcondizioni:**  è stata creata una istanza di Veicolo (creazione di istanza)
+
+    
+#**DA VEDERE DOPO**
+
+        
+## C02: ricercaItem
 
 **Operazione** ricercaItem(filtriDiRicerca)
 
@@ -42,6 +81,16 @@
               * viene aggiornato l'attributo i.ammontare 
               * viene aggiornata la quantità  in magazzino di item relativi a codiceItem (attributo modificato)
 
+## C01: ricercaIntervento
+
+**Operazione** ricercaIntervento(filtriRicerca)
+
+**Riferimenti** casi d'uso: Elabora Intervento
+
+**Precondizioni** nessuna 
+
+**Postcondizioni:**  è stato restiuito in output il codice dell'intervento se presente
+
 # C04: fineIntervento
 
 **Operazione** fineIntervento()
@@ -57,15 +106,6 @@
 
                 * l'attributo i.completato è diventato true
 
-# C05: ricercaIntervento
-
-**Operazione** ricercaIntervento(filtriRicerca)
-
-**Riferimenti** casi d'uso: Elabora Intervento
-
-**Precondizioni** nessuna 
-
-**Postcondizioni:**  è stato restiuito in output il codice dell'intervento se presente
 
 # C06: effettuaPagamento
 
