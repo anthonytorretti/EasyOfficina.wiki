@@ -31,7 +31,7 @@
 
 ## C02: nuovoIntervento
 
-**Operazione** nuovoIntervento(veicolo)
+**Operazione** nuovoIntervento(codVeicolo)
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
