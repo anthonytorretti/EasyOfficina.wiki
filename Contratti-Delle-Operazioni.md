@@ -11,7 +11,22 @@
 
 **Postcondizioni:**  
  
-              * è stato restiuito in output il codice del cliente se presente
+              * è stato restiuito in output il codice del cliente se presente oppure una lista di clienti             
+                qualora i filtri di ricerca siano meno restrittivi
+
+
+## C01: ricercaVeicolo
+
+**Operazione** ricercaVeicolo(filtriRicerca)
+
+**Riferimenti** casi d'uso: AvviaIntervento
+
+**Precondizioni** l'utente deve essere loggato nel sistema
+
+**Postcondizioni:**  
+ 
+              * è stato restiuito in output il codice del veicolo se presente oppure una lista di veicoli             
+                qualora i filtri di ricerca siano meno restrittivi
 
 
 ## C02: nuovoIntervento
